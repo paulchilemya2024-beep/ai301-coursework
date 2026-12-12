@@ -20,3 +20,14 @@ I chose this check because a historical claim and an active claim have different
 
 **Trade-offs**  
 Dates, assignment status, and pull request status made it easier to judge whether someone was actively working on an issue. Scope was harder to judge. On issue-20, the rubric still accepted a task the gold label rejected. An issue can have a clear description and still require more implementation work than it first appears. I would review borderline scope decisions myself before choosing an issue, especially when the description leaves the affected components or dependencies unclear.
+
+#Selection Rationale
+
+**1. How did this issue fit my interests and the time available?**  
+I chose issue #72 because I wanted a first contribution with a clear outcome I could check. The issue gave acceptance criteria, which helped me see what I would need to understand, change, and verify before calling the work complete. That made it easier to judge whether I could take it on within the time I had for the next unit.
+
+**2. What did the verdict identify correctly, and what did I weigh myself?**  
+My tool accepted all three candidates I evaluated: #72, #70, and #67. It identified #72 as a good fit based on its clear acceptance criteria. I also considered the recent maintainer-applied `good first issue` label on #72. That mattered to me because it was a signal from someone familiar with the project that the issue was suitable for a newcomer. My rubric did not have a separate check for that signal, so I weighed it myself when choosing among the three accepted issues.
+
+**3. How difficult did I expect the issue to be to claim?**  
+I expected the issue to be manageable to claim because I could explain why I chose it and what I planned to verify first. The part I was less certain about was how much setup and investigation it would take to confirm the problem in my own environment. Before posting a claim, I would check for a recent assignment, claim comment, or linked pull request and describe my first step clearly.
