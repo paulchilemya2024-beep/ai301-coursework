@@ -14,7 +14,7 @@ My first full run scored 15/20. The disagreements were on issue-01, issue-09, is
 I looked at issue-09, which concerned a Conda configuration option. My initial rubric rejected it, but the gold label was `accept`. The initial check treated a claim comment from 2022 as evidence that someone was still working on the issue. The comment was four years old at the time of the capture, and the linked pull request was closed. That made it a weak signal of an active claim. I revised the check to consider recency and evidence that a claim had lapsed. In the final saved run, my rubric accepted issue-09, matching the gold label.
 
 **Check rationale**  
-[Paste the exact wording of “Nobody already on it” from the uploaded `rubric.md` here.]
+> **Nobody already on it** — Evidence: "this issue: assignees:" and "linked PRs:" under Repo facts; comment thread claim comments with dates. Pass condition: Assignees is empty, no linked PR is currently open, AND any claim comment in the thread is either followed by a sign it lapsed (an unassignment notice, a closed/abandoned linked PR, or 60+ days of no follow-up before the capture date) — only an unaddressed claim within 60 days of the capture date counts as active. Weight: required.
 
 I chose this check because a historical claim and an active claim have different implications for a newcomer. The revised wording makes the tool consider whether the issue has an assignee, whether a linked pull request is still open, and whether a claim is recent or has visibly lapsed. That gives the tool concrete evidence to weigh before deciding that someone else is working on the issue.
 

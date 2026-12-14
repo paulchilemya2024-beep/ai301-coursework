@@ -12,7 +12,7 @@ you have been building skills):
     python3 run_eval.py --rubric path/to/your-rubric.md
 
 Point `--rubric` at your filled rubric. The shipped template
-(`../skill/rubric.md`) is empty on purpose, and the skill
+(`../rubric.md`) is empty on purpose, and the skill
 refuses to grade with an empty rubric, so write your checks and verdict
 rule first.
 
